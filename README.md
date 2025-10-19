@@ -2,7 +2,7 @@
 
 This is docker image of Nova Studio AI software (玲珑星核智玲软件包).
 
-**Notice**: This is not official docker image.
+**Notice**: This is not official docker image and is only for Linglong Nova Studio PC.
 
 ## Modules
 
